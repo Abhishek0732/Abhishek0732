@@ -8,12 +8,12 @@
  </div>
 <h3>🚀 I am a Aspiring Software Engineer, competitive programmer, AI/ML and web development enthusiast on a mission to create user-friendly web applications that solve real-world problems. Embracing challenges and continuously exploring new technologies and frameworks. Actively seeking opportunities to collaborate on open-source projects and contribute to the developer community.</h3>
 
-- 🛠️ **Languages & Frameworks:**  HTML, CSS, JavaScript(React), Java, Python(Django, Flask), PHP(CodeIgniter),SQL
+- 🛠️ **Languages & Frameworks:**  HTML, CSS, JavaScript(React), Java, Python(Django, Flask), PHP(Laravel, CodeIgniter),SQL
 - 💻 **Front-End Development:** Responsive web design, Single Page Applications (SPAs)
-- 🚀 **Back-End Development:** RESTful APIs, server-side scripting, database design (MySQL, MongoDB)
-- 🔧 **Tools & Technologies:** Git, VSCode, Google Colab, Jupyter
+- 🚀 **Back-End Development:** RESTful APIs, FastAPI, server-side scripting, database design (MySQL, MongoDB)
+- 🔧 **Tools & Technologies:** Git/Github, VSCode, Google Colab, Jupyter
 - 🏆 **Competitive Programming:** Geeksforgeeks, LeetCode, HackerRank, CodeChef
-- 🌐 **Web Technologies:** HTML5, CSS3, JavaScript (ES6+), Bootstrap
+- 🌐 **Web Technologies:** HTML5, CSS3, JavaScript (ES6+), Bootstrap, React, Redux
 - 📚 **Learning Journey:** Constantly exploring new technologies and frameworks to expand my skill set and improve my development capabilities.
 
 ## Skills
