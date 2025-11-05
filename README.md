@@ -1,19 +1,19 @@
  <h1 align = "center"> Hi 👋 I’m Abhishek </h1>
- <h3 align="center">A Passionate and Aspiring Software Engineer</h3>
+ <h3 align="center">Associate Software Engineer</h3>
  <br>
  <br>
  
 <div align="center" >
 <h3>About Me</h3> 
  </div>
-<h3>🚀 I am a Aspiring Software Engineer, competitive programmer, AI/ML and web development enthusiast on a mission to create user-friendly web applications that solve real-world problems. Embracing challenges and continuously exploring new technologies and frameworks. Actively seeking opportunities to collaborate on open-source projects and contribute to the developer community.</h3>
+<h3>🚀 Associate Software Engineer, competitive programmer, AI/ML and web development enthusiast on a mission to create user-friendly web applications that solve real-world problems. Embracing challenges and continuously exploring new technologies and frameworks. Actively seeking opportunities to collaborate on open-source projects and contribute to the developer community.</h3>
 
-- 🛠️ **Languages & Frameworks:**  HTML, CSS, JavaScript(React), Java, Python(Django, Flask), PHP(Laravel, CodeIgniter),SQL
+- 🛠️ **Languages & Frameworks:**  HTML, CSS, JavaScript(React), Java (Spring Boot), Python (Django, Flask) ,SQL
 - 💻 **Front-End Development:** Responsive web design, Single Page Applications (SPAs)
 - 🚀 **Back-End Development:** RESTful APIs, FastAPI, server-side scripting, database design (MySQL, MongoDB)
 - 🔧 **Tools & Technologies:** Git/Github, VSCode, Google Colab, Jupyter
 - 🏆 **Competitive Programming:** Geeksforgeeks, LeetCode, HackerRank, CodeChef
-- 🌐 **Web Technologies:** HTML5, CSS3, JavaScript (ES6+), Bootstrap, React, Redux
+- 🌐 **Web Technologies:** HTML5, CSS3, JavaScript (ES6+), Bootstrap, React.js, Redux, Vue.js
 - 📚 **Learning Journey:** Constantly exploring new technologies and frameworks to expand my skill set and improve my development capabilities.
 
 ## Skills
