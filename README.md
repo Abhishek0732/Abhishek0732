@@ -1,63 +1,126 @@
- <h1 align = "center"> Hi 👋 I’m Abhishek </h1>
- <h3 align="center">Associate Software Engineer</h3>
- <br>
- <br>
- 
-<div align="center" >
-<h3>About Me</h3> 
- </div>
-<h3>🚀 Associate Software Engineer, competitive programmer, AI/ML and web development enthusiast on a mission to create user-friendly web applications that solve real-world problems. Embracing challenges and continuously exploring new technologies and frameworks. Actively seeking opportunities to collaborate on open-source projects and contribute to the developer community.</h3>
+# Hi 👋, I'm Abhishek Kumar Verma
 
-- 🛠️ **Languages & Frameworks:**  HTML, CSS, JavaScript(React), Java (Spring Boot), Python (Django, Flask) ,SQL
-- 💻 **Front-End Development:** Responsive web design, Single Page Applications (SPAs)
-- 🚀 **Back-End Development:** RESTful APIs, FastAPI, server-side scripting, database design (MySQL, MongoDB)
-- 🔧 **Tools & Technologies:** Git/Github, VSCode, Google Colab, Jupyter
-- 🏆 **Competitive Programming:** Geeksforgeeks, LeetCode, HackerRank, CodeChef
-- 🌐 **Web Technologies:** HTML5, CSS3, JavaScript (ES6+), Bootstrap, React.js, Redux, Vue.js
-- 📚 **Learning Journey:** Constantly exploring new technologies and frameworks to expand my skill set and improve my development capabilities.
+### Software Engineer | Java | Spring Boot | REST APIs | MySQL
 
-## Skills
+I'm a Software Engineer passionate about building reliable backend systems, scalable REST APIs, and user-friendly web applications. I enjoy solving problems, learning new technologies, and writing clean, maintainable code.
 
-Here are some of the technologies and skills I work with:
+- 💼 Currently working at **Webkul** as a Software Engineer
+- ☕ Focused on **Java, Spring Boot, Hibernate, and REST API development**
+- 🗄️ Experienced in working with relational databases and backend application development
+- 🚀 Interested in microservices, system design, cloud technologies, and software architecture
+- 🧠 Practicing data structures and algorithms to strengthen problem-solving skills
+- 🤝 Open to collaborating on interesting software development and open-source projects
+
+---
+
+## 🛠️ Technical Skills
+
+**Languages**
+- Java, SQL, JavaScript, Python
+
+**Backend Development**
+- Spring Boot, Spring MVC, Spring Data JPA, Hibernate
+- RESTful APIs, Microservices fundamentals
+- Spring Security, JWT authentication
+
+**Databases & Caching**
+- MySQL, MongoDB, Redis
+
+**Frontend Development**
+- HTML5, CSS3, JavaScript, React.js, Bootstrap
+
+**Tools & Platforms**
+- Git, GitHub, Docker, Maven
+- IntelliJ IDEA, VS Code, Postman
+
+**Core Computer Science**
+- Object-Oriented Programming (OOP)
+- Data Structures and Algorithms
+- DBMS, SQL, Design Patterns
+
+---
+
+## 💻 Featured Projects
+
+### 1. TakeYouUp LMS
+A learning management platform designed to help users access courses and technical learning resources.
+
+**Tech Stack:** Java, Spring Boot, MySQL, React, TypeScript, JWT
+
+- Developed backend APIs for learning resources and course-related functionality.
+- Worked on authentication, protected routes, and frontend-backend integration.
+- Implemented database-backed functionality for learning content.
+
+### 2. HRConnect – Employee Management System
+
+An employee management application designed to streamline employee information management and HR operations.
+
+**Tech Stack:** Java, Spring Boot, Spring Data JPA, Hibernate, MySQL, REST APIs
+
+- Developed RESTful APIs to manage employee information and HR operations.
+- Implemented CRUD operations for employee records and profile management.
+- Designed database entities and integrated MySQL using Spring Data JPA and Hibernate.
+- Implemented employee authentication and leave management functionality.
+- Followed a layered architecture to separate controller, service, and repository responsibilities.
+
+### 3. Face Recognition Attendance System
+An attendance management project using computer vision techniques.
+
+**Tech Stack:** Python, OpenCV, Machine Learning
+
+- Explored face detection and recognition for attendance tracking.
+- Worked with image processing and computer vision techniques.
+
+---
+
+## 📊 GitHub Stats
+
 <p align="center">
-  <img src="https://img.icons8.com/color/48/000000/html-5--v1.png" alt="HTML5" title="HTML5" height="50" />
-  <img src="https://img.icons8.com/color/48/000000/css3.png" alt="CSS3" title="CSS3" height="50" />
-  <img src="https://img.icons8.com/color/48/000000/javascript.png" alt="JavaScript" title="JavaScript" height="50" />
-  <img src="https://img.icons8.com/color/48/000000/react-native.png" alt="React" title="React" height="50" />
-  <img src="https://img.icons8.com/?size=100&id=13679&format=png&color=000000" height="50"/>
-  <img src="https://img.icons8.com/?size=100&id=13460&format=png&color=000000)" height="50" />
-  <img src="https://img.icons8.com/color/48/000000/c.png" alt="C" title="C" height="50" />
-  <img src="https://img.icons8.com/color/48/000000/python.png" alt="Python" title="Python" height="50" />
-  <img src="https://img.icons8.com/color/48/000000/django.png" alt="Django" title="Django" height="50" />
-  <img src="https://img.icons8.com/color/48/000000/flask.png" alt="Flask" title="Flask" height="50" />
-  <img src="https://img.icons8.com/color/48/000000/pandas.png" alt="Pandas" title="Pandas" height="50" />
+  <img src="https://github-readme-stats.vercel.app/api?username=abhishek0732&show_icons=true&theme=tokyonight&hide_border=true" alt="Abhishek's GitHub statistics" />
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=abhishek0732&layout=compact&theme=tokyonight&hide_border=true&hide=C%2B%2B" alt="Most used programming languages" />
 </p>
 
+---
 
-## Connect with Me
+## 🔗 Connect With Me
 
-Let's connect and collaborate! You can reach me on:
+<p align="left">
+  <a href="https://www.linkedin.com/in/abhishekverma32/" target="_blank">
+    <img src="https://img.shields.io/badge/LinkedIn-Connect-blue?style=for-the-badge&logo=linkedin" alt="LinkedIn" />
+  </a>
+  <a href="https://github.com/abhishek0732" target="_blank">
+    <img src="https://img.shields.io/badge/GitHub-Follow-black?style=for-the-badge&logo=github" alt="GitHub" />
+  </a>
+  <a href="mailto:abhishekverma0732@gmail.com">
+    <img src="https://img.shields.io/badge/Email-Contact-red?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
+  </a>
+</p>
 
-- LinkedIn: [Abhishek Kumar Verma](https://www.linkedin.com/in/abhishekverma32/)
-- GitHub: [Abhishek0732](https://github.com/abhishek0732)
-- Gmail: abhishekverma0732@gmail.com
+---
 
+## 🏆 Open Source & Community
 
-## GSSOC(24) Badges 
-<div style='display:flex; align-items:center; gap: 10px;' align='center'> <a href="https://gssoc.girlscript.tech/leaderboard"> 
- <img src="https://raw.githubusercontent.com/GSSoC24/Postman-Challenge/main/docs/assets/1.png" width="100px" height="100px" /> 
- <img src="https://raw.githubusercontent.com/GSSoC24/Postman-Challenge/main/docs/assets/2.png" width="100px" height="100px" /> 
- <img src="https://raw.githubusercontent.com/GSSoC24/Postman-Challenge/main/docs/assets/3.png" width="100px" height="100px" /> 
- <img src="https://raw.githubusercontent.com/GSSoC24/Postman-Challenge/main/docs/assets/4.png" width="100px" height="100px" /> 
- <img src="https://raw.githubusercontent.com/GSSoC24/Postman-Challenge/main/docs/assets/5.png" width="100px" height="100px" /> </a> 
-</div>
+- GirlScript Summer of Code (GSSoC '24)
+- Hacktoberfest 2023 & 2024
 
+<p align="center">
+  <a href="https://gssoc.girlscript.tech/leaderboard">
+    <img src="https://raw.githubusercontent.com/GSSoC24/Postman-Challenge/main/docs/assets/1.png" width="90" alt="GSSoC badge 1" />
+    <img src="https://raw.githubusercontent.com/GSSoC24/Postman-Challenge/main/docs/assets/2.png" width="90" alt="GSSoC badge 2" />
+    <img src="https://raw.githubusercontent.com/GSSoC24/Postman-Challenge/main/docs/assets/3.png" width="90" alt="GSSoC badge 3" />
+    <img src="https://raw.githubusercontent.com/GSSoC24/Postman-Challenge/main/docs/assets/4.png" width="90" alt="GSSoC badge 4" />
+    <img src="https://raw.githubusercontent.com/GSSoC24/Postman-Challenge/main/docs/assets/5.png" width="90" alt="GSSoC badge 5" />
+  </a>
+  <br/>
+  <a href="https://holopin.io/@abhishek_kverma">
+    <img src="https://holopin.me/abhishek_kverma" alt="Hacktoberfest and open-source badges" />
+  </a>
+</p>
 
+---
 
-## Hacktoberfest 2024 and 2023
+### 💡 My Goal
 
-[![An image of @abhishek_kverma's Holopin badges, which is a link to view their full Holopin profile](https://holopin.me/abhishek_kverma)](https://holopin.io/@abhishek_kverma)
-<!---
-Abhishek0732/Abhishek0732 is a ✨ special ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-You can click the Preview link to take a look at your changes.
---->
+Continuously improving my backend engineering skills, building practical projects, and contributing to software that solves real-world problems.
+
+⭐ Thanks for visiting my profile! Feel free to explore my repositories and connect with me.
