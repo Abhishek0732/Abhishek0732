@@ -80,8 +80,8 @@ A full-stack multi-tenant project and team management SaaS platform enabling tea
 ## 📊 GitHub Stats
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=abhishek0732&show_icons=true&theme=tokyonight&hide_border=true" alt="Abhishek's GitHub statistics" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=abhishek0732&layout=compact&theme=tokyonight&hide_border=true&hide=C%2B%2B" alt="Most used programming languages" />
+  <img src="./profile/stats.svg" alt="Abhishek's GitHub statistics" />
+  <img src="./profile/top-langs.svg" alt="Most used programming languages" />
 </p>
 
 ---
