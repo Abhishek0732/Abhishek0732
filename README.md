@@ -1,11 +1,11 @@
 # Hi 👋, I'm Abhishek Kumar Verma
 
-### Software Engineer | Java | Spring Boot | REST APIs | MySQL
+### Software Engineer | Java | Spring Boot | Python | Django | REST APIs | MySQL
 
 I'm a Software Engineer passionate about building reliable backend systems, scalable REST APIs, and user-friendly web applications. I enjoy solving problems, learning new technologies, and writing clean, maintainable code.
 
 - 💼 Currently working at **Webkul** as a Software Engineer
-- ☕ Focused on **Java, Spring Boot, Hibernate, and REST API development**
+- ☕ Focused on **Java, Spring Boot, Hibernate, Python, Django, and REST API development**
 - 🗄️ Experienced in working with relational databases and backend application development
 - 🚀 Interested in microservices, system design, cloud technologies, and software architecture
 - 🧠 Practicing data structures and algorithms to strengthen problem-solving skills
@@ -19,9 +19,9 @@ I'm a Software Engineer passionate about building reliable backend systems, scal
 - Java, SQL, JavaScript, Python
 
 **Backend Development**
-- Spring Boot, Spring MVC, Spring Data JPA, Hibernate
-- RESTful APIs, Microservices fundamentals
-- Spring Security, JWT authentication
+- Java: Spring Boot, Spring MVC, Spring Data JPA, Hibernate, Spring Security
+- Python: Django, Flask, FastAPI
+- RESTful APIs, Microservices fundamentals, JWT authentication
 
 **Databases & Caching**
 - MySQL, MongoDB, Redis
@@ -53,23 +53,27 @@ A learning management platform designed to help users access courses and technic
 
 ### 2. HRConnect – Employee Management System
 
-An employee management application designed to streamline employee information management and HR operations.
+An employee management application built with Python and Django to streamline employee information management and HR operations.
 
-**Tech Stack:** Java, Spring Boot, Spring Data JPA, Hibernate, MySQL, REST APIs
+**Tech Stack:** Python, Django, Django ORM, MySQL, REST APIs
 
-- Developed RESTful APIs to manage employee information and HR operations.
-- Implemented CRUD operations for employee records and profile management.
-- Designed database entities and integrated MySQL using Spring Data JPA and Hibernate.
+- Developed backend logic and RESTful APIs using Python and Django to manage employee information and HR operations.
+- Implemented CRUD operations for employee records and profile management using Django ORM.
+- Designed database models and integrated MySQL with Django migrations.
 - Implemented employee authentication and leave management functionality.
-- Followed a layered architecture to separate controller, service, and repository responsibilities.
+- Followed Django's MVT architecture to keep models, business logic, and presentation cleanly separated.
 
-### 3. Face Recognition Attendance System
-An attendance management project using computer vision techniques.
+### 3. WorkSphere – Project & Team Management SaaS Platform
 
-**Tech Stack:** Python, OpenCV, Machine Learning
+A full-stack multi-tenant project and team management SaaS platform enabling teams to organize workspaces, manage projects via interactive Kanban boards, collaborate on tasks, and track productivity metrics.
 
-- Explored face detection and recognition for attendance tracking.
-- Worked with image processing and computer vision techniques.
+**Tech Stack:** Java, Spring Boot, Spring Security, Spring Data JPA, MySQL, Flyway, React, TypeScript, Tailwind CSS, Docker, JWT
+
+- Built a modular monolith backend featuring multi-tenant workspace isolation and role-based access control (RBAC).
+- Implemented stateless JWT Bearer authentication paired with rotated opaque refresh tokens stored in `HttpOnly` cookies.
+- Developed interactive Kanban task workflows with JPA `@Version` optimistic locking to prevent concurrent update conflicts.
+- Added threaded task comments, workspace audit trails, an in-app notification center, and productivity analytics.
+- Set up Flyway schema migrations, Swagger/OpenAPI documentation, JUnit 5 & Mockito test suites, and Docker Compose containerization.
 
 ---
 
